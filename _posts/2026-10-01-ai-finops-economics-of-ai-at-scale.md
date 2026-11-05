@@ -126,6 +126,8 @@ Keep the rhythm afterwards. A monthly value review that puts cost per accepted o
 The question I would put to any leadership team shipping AI features is simple to ask and hard to answer well. For one useful outcome your product delivers, can you explain what it cost, why it cost that, what the customer paid for it, and who is accountable when any of those numbers moves? If the answer depends on a reconstruction from invoices, the economics are not yet designed in. If it can be answered from the system, on demand, with a known variance, the business is ready to scale what it built.
 
 
+*Follow-up: [AI Broke SaaS Pricing. Here's the New Billing Architecture](/blog/ai-broke-saas-pricing/) turns this cost into a price, with a model gateway, Metronome and Stripe.*
+
 ---
 
 ### Sources
