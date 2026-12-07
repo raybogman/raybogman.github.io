@@ -1,7 +1,7 @@
 ---
 title: About Ray Bogman
 subtitle: Entrepreneur · AI Innovator · CTO · Speaker · Trainer · Author
-description: 'Ray Bogman — 25+ years in tech. Ex-Adobe Head of Commerce Customer Engineering, founder of 5 companies, now Head of Innovation at Alumio building a new AI product.'
+description: 'Ray Bogman — 25+ years in tech. Ex-Adobe, ex-Head of Innovation at Alumio, founder of 5 companies, award-winning Fractional CTO and technology strategist.'
 featured_image: /assets/images/raybogman-about.jpg
 seo:
   type: ProfilePage
@@ -32,10 +32,11 @@ In **2022** he moved into senior leadership as **Senior Global Software Support 
 
 In **2021** Ray won Adobe's **Global Consultant of the Year Award** for his work on Alshaya's brands (H&M, Victoria's Secret, Footlocker, Bath & Body Works, and 15+ more). He also serves on the **Adobe Commerce Certification Advisory Board**.
 
-### Innovation & AI (2025 – present)
-Since **April 2025**, Ray is **Head of Innovation at [Alumio](https://alumio.com)** — the iPaaS for enterprise commerce. He is leading the creation of a **net-new AI product from scratch**, from concept to execution, and driving an innovation strategy centered on AI, cloud, and scalable integrations.
+### Innovation & AI at Alumio (April 2025 – September 2026)
+From **April 2025** Ray was **Head of Innovation at [Alumio](https://alumio.com)** — the iPaaS for enterprise commerce. He led the creation of a **net-new AI product from scratch**, from concept to execution, and drove an innovation strategy centered on AI, cloud, and scalable integrations. That work was recognised with two [Business Leader Awards 2026](#awards--recognition).
 
-His focus: bridging business and technology through clear, actionable strategies — aligning innovation with growth, and building the foundation for long-term product direction.
+### Fractional CTO & strategy (October 2026 – present)
+Today Ray works as a **[Fractional CTO](/fractional-cto)** and technology & innovation strategist: bridging business and technology through clear, actionable strategies, aligning innovation with growth, and helping teams put AI, cloud and integration to work.
 
 ## What he's known for
 
@@ -45,6 +46,15 @@ His focus: bridging business and technology through clear, actionable strategies
 - **Founder of [Mage.coach](/mage-coach)** — open-source Magento performance monitoring tool
 - **Community** — organizer of Magento User Group Amsterdam (2010 – 2018), co-organizer of WebPerfDays Amsterdam since 2013
 - **Educator** — guest lecturer at VU University of Amsterdam, author for Web Designer Magazine and Computable
+
+## Awards & recognition
+
+- **Most Innovative Integration Technology Leader 2026 (Europe)** — Business Leader Awards 2026, [Acquisition International](https://www.acquisition-international.com/winners/ray-bogman/). Individual recognition for his innovation work at Alumio.
+- **Leading Cloud Integration & Business Automation Platform 2026 (Europe)** — Business Leader Awards 2026, [Acquisition International](https://www.acquisition-international.com/winners/ray-bogman/). Company recognition for Alumio.
+- **Global Consultant of the Year 2021** — Adobe, for his work on Alshaya's brands (H&M, Victoria's Secret, Footlocker, Bath & Body Works, and 15+ more).
+- **Member of the Adobe Commerce Certification Advisory Board**
+
+[View the Business Leader Awards 2026 winner page →](https://www.acquisition-international.com/winners/ray-bogman/)
 
 ## Certifications
 
@@ -64,16 +74,16 @@ His focus: bridging business and technology through clear, actionable strategies
 ## Frequently asked questions
 
 ### Who is Ray Bogman?
-Ray Bogman is a Dutch technology leader with 25+ years of experience. He is currently Head of Innovation at Alumio, where he is building a new AI product from scratch. He is also available as a Fractional CTO. Former Head of Commerce Customer Engineering EMEA at Adobe, founder of five companies, and author of the Magento 2 Cookbook.
+Ray Bogman is a Dutch technology leader with 25+ years of experience. Today he works as a Fractional CTO and technology & innovation strategist. Former Head of Innovation at Alumio, where he built a new AI product from scratch. Former Head of Commerce Customer Engineering EMEA at Adobe, founder of five companies, and author of the Magento 2 Cookbook.
 
 ### What does Ray do today?
-Ray is Head of Innovation at Alumio since April 2025, leading the creation of a net-new AI product and driving innovation strategy focused on AI, cloud, and scalable integrations. He is also available as a Fractional CTO for scaling companies that need senior technology leadership.
+Ray works as a Fractional CTO and technology & innovation strategist for scaling companies that need senior technology leadership — AI strategy, cloud, integration and architecture.
 
 ### Is Ray available as a Fractional CTO?
 Yes. Ray offers senior [Fractional CTO](/fractional-cto) services — AI strategy, cloud, integration, architecture, and team leadership — for scaling companies that need board-facing technology leadership without a full-time hire. He is formally [CTO Academy Certified](https://platform.cto.academy/course_certificate/1749021729045x108865566081922430).
 
-### What AI work is Ray doing at Alumio?
-At Alumio, Ray leads the creation of a new AI product from scratch — from concept to execution. He drives an innovation strategy focused on AI, cloud, and scalable integrations, identifies emerging technologies, and collaborates with the CEO, Product, and R&D teams to align innovation with growth.
+### What did Ray do at Alumio?
+As Head of Innovation at Alumio (April 2025 – September 2026), Ray led the creation of a new AI product from scratch — from concept to execution. He drove an innovation strategy focused on AI, cloud, and scalable integrations, identified emerging technologies, and worked with the CEO, Product, and R&D teams to align innovation with growth.
 
 ### What companies has Ray founded?
 Five, as CEO or CTO: **Jira ICT** (2005 – 2017), **Yireo** (2009 – 2011), **Wild Hibiscus NL** (2010 – 2014), **SupportDesk BV** (2011 – 2017), and **Rapido Internet Solutions BV** (2013 – 2017).
@@ -82,10 +92,10 @@ Five, as CEO or CTO: **Jira ICT** (2005 – 2017), **Yireo** (2009 – 2011), **
 Ray is a Magento evangelist and the original "Magento Doctor" — a Q&A persona he created in 2012 for Meet Magento events worldwide. He founded the Magento User Group Amsterdam (2010 – 2018), co-authored the [Magento 2 Cookbook](/magento-2-cookbook), created the [Mage.coach](/mage-coach) performance tool, and has trained over 1,000 Magento professionals worldwide since 2008.
 
 ### What awards has Ray won?
-Ray won **Adobe's Global Consultant of the Year 2021** for his work on Alshaya's brands — H&M, Victoria's Secret, Footlocker, Bath & Body Works, and 15 more. He is also a member of the Adobe Commerce Certification Advisory Board.
+In 2026 Ray received two [Business Leader Awards from Acquisition International](https://www.acquisition-international.com/winners/ray-bogman/): **Most Innovative Integration Technology Leader 2026 (Europe)** and **Leading Cloud Integration & Business Automation Platform 2026 (Europe)** for Alumio. Earlier he won **Adobe's Global Consultant of the Year 2021** for his work on Alshaya's brands — H&M, Victoria's Secret, Footlocker, Bath & Body Works, and 15 more. He is also a member of the Adobe Commerce Certification Advisory Board.
 
 ### Where is Ray based?
-Amstelveen, Netherlands. Remote by default in Europe-friendly time zones, and available for on-site engagements anywhere in the world when travel is funded by the client. Fluent in English and Dutch.
+Soesterberg, Netherlands. Remote by default in Europe-friendly time zones, and available for on-site engagements anywhere in the world when travel is funded by the client. Fluent in English and Dutch.
 
 ### How can I contact Ray?
 The fastest way is to [book a 30-minute intro call](https://calendar.app.google/cmgMRzhbkGUhHGRi7). You can also email [hello@raybogman.com](mailto:hello@raybogman.com), call or text [+31 6 1088 4153](tel:0031610884153), or connect on [LinkedIn](https://linkedin.com/in/raybogman).

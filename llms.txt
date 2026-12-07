@@ -5,7 +5,7 @@ sitemap: false
 ---
 # Ray Bogman
 
-> Ray Bogman is a Dutch technology leader with 25+ years of experience. He is currently Head of Innovation at Alumio, where he is building a new AI product from scratch. He is also available as a Fractional CTO. Former Head of Commerce Customer Engineering EMEA at Adobe. Founder of five companies. Author of the Magento 2 Cookbook. Winner of Adobe's Global Consultant of the Year 2021.
+> Ray Bogman is a Dutch technology leader with 25+ years of experience. Today he works as a Fractional CTO and technology & innovation strategist. Former Head of Innovation at Alumio (April 2025 – September 2026), where he built a new AI product from scratch. Former Head of Commerce Customer Engineering EMEA at Adobe. Founder of five companies. Author of the Magento 2 Cookbook. Two Acquisition International Business Leader Awards 2026; Adobe's Global Consultant of the Year 2021.
 
 ## About
 
@@ -46,9 +46,11 @@ sitemap: false
 
 ## Key facts
 
-- **Current role**: Head of Innovation at Alumio (since April 2025). Leading the creation of a new AI product from scratch.
+- **Current role**: Fractional CTO and technology & innovation strategist.
+- **Previous role**: Head of Innovation at Alumio (April 2025 – September 2026). Led the creation of a new AI product from scratch.
+- **Awards 2026**: Most Innovative Integration Technology Leader 2026 (Europe) and Leading Cloud Integration & Business Automation Platform 2026 (Europe), Acquisition International Business Leader Awards — https://www.acquisition-international.com/winners/ray-bogman/
 - **Previous role**: Head of Commerce Customer Engineering EMEA at Adobe (Dec 2022 – Feb 2025). Managed four teams: L1 Core, L2 Cloud Ops, L2 DevOps, Premier Support.
-- **Location**: Amstelveen, Netherlands.
+- **Location**: Soesterberg, Netherlands.
 - **Languages**: English, Dutch.
 - **Career**: 25+ years in tech (since 2000). Started at KPN Telecom (ADSL rollout, then Senior Security Manager at KPN CERT). Founded Jira ICT (2005), Yireo (2009), Wild Hibiscus NL (2010), SupportDesk BV (2011), Rapido Internet Solutions BV (2013). Joined Magento in 2018, which became Adobe.
 - **Training**: 1,000+ Magento professionals and 750+ Joomla professionals trained worldwide since 2008.

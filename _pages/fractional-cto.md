@@ -36,11 +36,11 @@ Most companies don't need a full-time CTO until they're past ~30 engineers. Befo
 
 ## What I bring
 
-**25+ years in tech** — from ADSL rollout and security at KPN Telecom, through founding five companies as CEO / CTO (Jira ICT, Yireo, Wild Hibiscus, SupportDesk, Rapido), to seven years of senior leadership at Magento / Adobe, and now **Head of Innovation at Alumio** leading a net-new AI product.
+**25+ years in tech** — from ADSL rollout and security at KPN Telecom, through founding five companies as CEO / CTO (Jira ICT, Yireo, Wild Hibiscus, SupportDesk, Rapido), to seven years of senior leadership at Magento / Adobe, and most recently **Head of Innovation at Alumio** (April 2025 – September 2026), leading a net-new AI product — work recognised with two Business Leader Awards 2026.
 
-- **AI strategy & delivery** — currently building a net-new AI product from scratch at Alumio. AWS Certified AI Practitioner (AIF-C01), Oxford Artificial Intelligence Programme alumnus, hands-on with LLMs, RAG, agents, and AI governance.
+- **AI strategy & delivery** — built a net-new AI product from scratch at Alumio. AWS Certified AI Practitioner (AIF-C01), Oxford Artificial Intelligence Programme alumnus, hands-on with LLMs, RAG, agents, and AI governance.
 - **Formally certified Fractional CTO** — [CTO Academy certified](https://platform.cto.academy/course_certificate/1749021729045x108865566081922430) — most "Fractional CTOs" haven't done formal training for the role. I have.
-- **SaaS, cloud & integration architecture** — daily work at Alumio (iPaaS for enterprise) on event-driven, API-first integration across ERP, CRM, OMS, PIM, payments, and data warehouse. AWS Certified Cloud Practitioner.
+- **SaaS, cloud & integration architecture** — hands-on at Alumio (iPaaS for enterprise) with event-driven, API-first integration across ERP, CRM, OMS, PIM, payments, and data warehouse. AWS Certified Cloud Practitioner.
 - **Enterprise leadership & team building** — ex-Adobe **Head of Commerce Customer Engineering EMEA** (4 teams: L1 Core, L2 Cloud Ops, L2 DevOps, Premier Support). Won Adobe's **Global Consultant of the Year 2021** for work on Alshaya's brands (H&M, Victoria's Secret, Footlocker, Bath & Body Works + 15 more).
 - **Performance & reliability** — founder of [Mage.coach](/mage-coach), a performance monitoring platform. Co-organizer of WebPerfDays Amsterdam since 2013.
 - **Security & compliance** — Red Hat Certified Engineer (RHCE), Certified Ethical Hacker (CEH), former KPN CERT Senior Security Manager — security and resilience baked into every architecture.

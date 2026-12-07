@@ -190,6 +190,6 @@ They're independent plugins. Use [AI Content Orchestrator](/products/ai-content-
 
 ### Built by Ray Bogman
 
-25+ years in tech, ex-Adobe Head of Commerce Customer Engineering, AWS Certified AI Practitioner, Oxford AI Programme alumnus, currently Head of Innovation at Alumio. This site you're reading right now is published with this plugin. [Learn more about Ray →](/about/)
+25+ years in tech, ex-Adobe Head of Commerce Customer Engineering, AWS Certified AI Practitioner, Oxford AI Programme alumnus, former Head of Innovation at Alumio and now a Fractional CTO. This site you're reading right now is published with this plugin. [Learn more about Ray →](/about/)
 
 {% include reviews.html %}

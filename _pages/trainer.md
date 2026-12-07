@@ -43,7 +43,7 @@ I've been training engineers, ops teams, and tech leaders since 2000 — **1,000
 
 - **Practical, never academic** — every concept lands with hands-on exercises
 - **Senior peer for the senior people in the room** — I've built and led teams at every scale, from 2-person startup to global L2 engineering at Adobe
-- **Current** — AI, cloud, and modern architecture aren't a sideline; they're what I do daily at Alumio
+- **Current** — AI, cloud, and modern architecture aren't a sideline; they've been my daily work, most recently as Head of Innovation at Alumio
 - **Track record** — 1,750+ trained, author of the [Magento 2 Cookbook](/magento-2-cookbook), 3× Adobe Commerce Subject Matter Expert and exam writer
 
 ## Get in touch

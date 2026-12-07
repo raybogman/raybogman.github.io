@@ -5,7 +5,7 @@ description: 'Privacy policy for raybogman.com — what data this site collects 
 
 **Last updated: 3 September 2026**
 
-This website, raybogman.com, is the personal and professional site of Ray Bogman, based in Amstelveen, the Netherlands. It is a static website: it has no user accounts, no login, no comment system, and it sets no tracking cookies of its own.
+This website, raybogman.com, is the personal and professional site of Ray Bogman, based in Soesterberg, the Netherlands. It is a static website: it has no user accounts, no login, no comment system, and it sets no tracking cookies of its own.
 
 ## What this site collects
 

@@ -250,6 +250,6 @@ AI Content Orchestrator is the successor to AI Content Creator. It includes a bu
 
 ### Built by Ray Bogman
 
-25+ years in tech, ex-Adobe Head of Commerce Customer Engineering, AWS Certified AI Practitioner, Oxford AI Programme alumnus, and currently Head of Innovation at Alumio. This plugin is built from real experience with content at enterprise scale. [Learn more about Ray →](/about/)
+25+ years in tech, ex-Adobe Head of Commerce Customer Engineering, AWS Certified AI Practitioner, Oxford AI Programme alumnus, former Head of Innovation at Alumio and now a Fractional CTO. This plugin is built from real experience with content at enterprise scale. [Learn more about Ray →](/about/)
 
 {% include reviews.html %}

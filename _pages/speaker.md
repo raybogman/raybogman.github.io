@@ -10,7 +10,7 @@ Sharing what I learn is one of my favourite parts of the job. I've been speaking
 ## Topics I speak on now
 
 - **AI in production** — from prompt to RAG to agents and multi-agent systems. What's hype, what ships, what to govern
-- **Building an AI product from scratch** — current lessons from leading a net-new AI product at Alumio
+- **Building an AI product from scratch** — lessons from leading a net-new AI product at Alumio
 - **Innovation & technology strategy** — how scaling companies actually adopt new tech without breaking what works
 - **Composable architecture & integration** — iPaaS, event-driven systems, modern enterprise architecture
 - **Digital commerce & Adobe Commerce** — strategy, replatforming, performance, headless / PWA
